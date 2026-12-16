@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f2a37&height=130&section=header&text=Jimmy%20Maulana&fontSize=46&fontColor=ffffff&fontAlignY=55" alt="Jimmy Maulana" width="100%" />
   <a href="https://jimmy-maulana.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=640&height=40&lines=Informatics+Engineering+Graduate;Front-End+Developer;Building+modern+web+apps+with+Next.js;Writing+type-safe+code+with+TypeScript;Turning+designs+into+clean+interfaces;Learning+Google+Cloud+every+day" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=640&height=40&lines=Informatics+Engineering+%7C+Universitas+Sriwijaya;Front-End+Developer;Building+modern+web+apps+with+Next.js;Writing+type-safe+code+with+TypeScript;Turning+designs+into+clean+interfaces;Learning+Google+Cloud+every+day" alt="Typing animation" />
   </a>
   <p>
     <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
@@ -20,7 +20,10 @@
  
 <h2>About</h2>
 <p>
-  I am an Informatics Engineering graduate from Universitas Sriwijaya with hands-on experience in front-end web development and multimedia content management, including graphic design, for campus organizations. I focus on building clean, responsive, and user-centered web interfaces, and I am continuously deepening my skills in modern web development with Next.js and TypeScript.
+  Front-End Developer with a background in Informatics Engineering from Universitas Sriwijaya, focused on building responsive, accessible, and maintainable web applications. I work primarily with React, Next.js, TypeScript, and Tailwind CSS, with a strong emphasis on clean code and consistent user interfaces.
+</p>
+<p>
+  Alongside development, I have managed multimedia content and graphic design for campus organizations, which gives me a practical eye for visual communication and collaboration with non-technical teams. I am currently expanding my knowledge of cloud technologies through Google Cloud Skills Boost, and I am open to opportunities in front-end and web development.
 </p>
  
 <h2>Focus Areas</h2>
