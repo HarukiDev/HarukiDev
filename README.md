@@ -14,14 +14,15 @@
     <a href="https://jimmy-maulana.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white&labelColor=58A6FF" alt="Portfolio" /></a>
     <a href="https://www.linkedin.com/in/jimmy-maulana-1622b1270/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white&labelColor=0077B5" alt="LinkedIn" /></a>
     <a href="mailto:jimmymaulana01@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836" alt="Email" /></a>
+    <a href="https://www.kaggle.com/jimmymaulana"><img src="https://img.shields.io/badge/Kaggle-0d1117?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=20BEFF" alt="Kaggle" /></a>
   </p>
 </div>
-
+ 
 <h2>About</h2>
 <p>
   I am an Informatics Engineering graduate from Universitas Sriwijaya with hands-on experience in front-end web development and multimedia content management, including graphic design, for campus organizations. I focus on building clean, responsive, and user-centered web interfaces, and I am continuously deepening my skills in modern web development with Next.js and TypeScript.
 </p>
-
+ 
 <h2>Focus Areas</h2>
 <ul>
   <li><b>Front-end development:</b> responsive interfaces with React, Next.js, and Tailwind CSS</li>
@@ -29,7 +30,7 @@
   <li><b>Type-safe code:</b> adopting TypeScript for more maintainable projects</li>
   <li><b>Cloud fundamentals:</b> learning Google Cloud through Cloud Skills Boost</li>
 </ul>
-
+ 
 <h2>Tech Stack</h2>
 <table align="center">
   <tr>
@@ -49,7 +50,7 @@
     <td><img src="https://skillicons.dev/icons?i=git,github,vercel,figma,gcp" alt="Tools and cloud" /></td>
   </tr>
 </table>
-
+ 
 <h2>Portfolio &amp; Credentials</h2>
 <table align="center" width="100%">
   <tr>
@@ -73,7 +74,7 @@
     </td>
   </tr>
 </table>
-
+ 
 <h2>GitHub Statistics</h2>
 <table align="center" width="100%">
   <tr>
@@ -85,10 +86,12 @@
     </td>
   </tr>
 </table>
-
+ 
 <h2>Contact</h2>
 <p>
   <a href="https://www.linkedin.com/in/jimmy-maulana-1622b1270/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:jimmymaulana01@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.kaggle.com/jimmymaulana"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
   <a href="https://www.instagram.com/jm_sora"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
+ 
